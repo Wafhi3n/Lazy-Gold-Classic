@@ -1,0 +1,49 @@
+## Interface: 11508
+## Title: Lazy Gold Classic
+## Version: 1.4
+## Author: Sosh
+## IconTexture: Interface\AddOns\LazyGoldClassic\images\Inv_misc_coin_01.tga
+## Notes: A gold-making toolkit for Vanilla Classic & Season of Discovery.
+## OptionalDeps: Auctionator
+## SavedVariables: LazyGoldDB
+
+# Libs
+libs/LibStub/LibStub.lua
+libs/LibDBIcon-1.0/CallbackHandler-1.0/CallbackHandler-1.0.lua
+libs/LibDataBroker-1.1/LibDataBroker-1.1.lua
+libs/LibDBIcon-1.0/LibDBIcon-1.0/LibDBIcon-1.0.lua
+
+# Core
+Core/Core.lua
+Core/Events.lua
+Core/Update.lua
+Core/Settings.lua
+
+# Data
+Data/Professions.lua
+Data/Recipes.lua
+Data/RecipeItems.lua
+Data/Essences_classic.lua
+Data/Vendors.lua
+Data/Gathering.lua
+Data/WaylaidSupplies.lua
+Data/WarEffort.lua
+
+# Utils
+Utils/ItemButton.lua
+Utils/Prices.lua
+
+# Calculations
+Calculations/CraftProfit.lua
+Calculations/ProfessionView.lua
+Calculations/EssenceFlip.lua
+Calculations/GatheringProfit.lua
+Calculations/WaylaidView.lua
+Calculations/WarEffortView.lua
+
+# UI
+UI/Frame_classic.lua
+UI/CreateUI_classic.lua
+UI/RecipePopup_classic.lua
+UI/SettingsPanel.lua
+UI/GuideFrame_classic.lua

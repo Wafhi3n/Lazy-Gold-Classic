@@ -1,0 +1,10 @@
+# WoW / OS cruft
+*.bak
+*.tmp
+*.orig
+Thumbs.db
+.DS_Store
+
+# SavedVariables (jamais dans le dossier addon, mais au cas où)
+*.lua.bak
+LazyGoldDB.lua
